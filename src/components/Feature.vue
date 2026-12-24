@@ -186,6 +186,8 @@ onMounted(() => {
   </div>
 </template>
 <style scoped>
+@reference "../index.css";
+
 .feature {
   @apply mx-auto w-[90%] opacity-0 lg:mr-3 lg:w-1/3;
 }

@@ -133,14 +133,16 @@ onMounted(() => {
   </div>
 </template>
 <style scoped>
+@reference "../index.css";
+
 .identity {
   @apply pt-4 text-center text-xl text-primary-normal  lg:text-4xl;
 }
 
 .cooperation-item {
   @apply mx-auto flex w-[90%] items-center justify-center lg:w-1/3;
-  &-btn {
-    @apply w-1/2 lg:w-auto;
-  }
+}
+.cooperation-item-btn {
+  @apply w-1/2 lg:w-auto;
 }
 </style>

@@ -104,6 +104,8 @@ onMounted(() => {
 </template>
 
 <style scoped>
+@reference "../../index.css";
+
 .light {
   @apply h-12 w-12;
 }

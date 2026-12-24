@@ -1,6 +1,63 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --color-primary-light: #b0d2de;
+  --color-primary-normal: #007fab;
+  --color-primary-dark: #003a4f;
+  --color-secondary-light: #ffe2a9;
+  --color-secondary-normal: #ffc37d;
+  --color-secondary-dark: #a46039;
+  --color-highlight-light: #ffb5a4;
+  --color-highlight-normal: #ff5136;
+  --color-highlight-dark: #cd331a;
+  --color-red-500: #ef4444;
+
+  /* 行高用固定值，切換斷點字級時不會跟著縮放（沿用 Tailwind 3 的行為） */
+  --text-base--line-height: 1.5rem;
+  --text-lg--line-height: 1.75rem;
+  --text-xl--line-height: 1.75rem;
+  --text-2xl--line-height: 2rem;
+  --text-3xl: 1.75rem; /* 28px */
+  --text-3xl--line-height: initial;
+  --text-4xl: 2rem; /* 32px */
+  --text-4xl--line-height: initial;
+  --text-5xl: 2.75rem; /* 44px */
+  --text-5xl--line-height: initial;
+
+  --background-image-sponsor: url(/src/assets/btn/btn_sponsor.png);
+  --background-image-sponsor-h: url(/src/assets/btn/btn_sponsor_h.png);
+
+  --animate-enlarge: enlarge 1s linear infinite;
+  --animate-jump: jump 0.1s linear infinite alternate;
+  --animate-mask: mask 1s linear;
+
+  @keyframes enlarge {
+    0% {
+      transform: scale(0);
+      opacity: 1;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 0;
+    }
+  }
+  @keyframes jump {
+    0% {
+      transform: translateY(-6px);
+    }
+    100% {
+      transform: translateY(0);
+    }
+  }
+  @keyframes mask {
+    0% {
+      clip-path: circle(5% at 50% 50%);
+    }
+    100% {
+      clip-path: circle(100% at 50% 50%);
+    }
+  }
+}
 
 @font-face {
   font-family: "GenJyuuGothic";
@@ -42,7 +99,7 @@
   }
 
   .btn {
-    @apply w-[180px] rounded-2xl bg-secondary-dark p-1 text-lg text-white hover:bg-highlight-normal;
+    @apply w-[180px] cursor-pointer rounded-2xl bg-secondary-dark p-1 text-lg text-white hover:bg-highlight-normal;
   }
 }
 
