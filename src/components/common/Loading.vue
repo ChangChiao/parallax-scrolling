@@ -59,9 +59,9 @@ onUnmounted(() => {
 }
 
 .img-preload {
-  background-image: url("src/assets/btn/btn_user_h.png"),
-    url("src/assets/btn/btn_burger_close_h.png"),
-    url("src/assets/btn/btn_burger_open_h.png"),
-    url("src/assets/btn/btn_join_h.png");
+  background-image: url("@/assets/btn/btn_user_h.png"),
+    url("@/assets/btn/btn_burger_close_h.png"),
+    url("@/assets/btn/btn_burger_open_h.png"),
+    url("@/assets/btn/btn_join_h.png");
 }
 </style>
