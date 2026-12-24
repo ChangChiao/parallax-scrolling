@@ -172,6 +172,8 @@ onMounted(() => {
   </section>
 </template>
 <style scoped>
+@reference "../index.css";
+
 .sponsor {
   @apply mx-auto mb-12 w-[200px] cursor-pointer opacity-0 lg:mb-0 lg:w-auto;
 }

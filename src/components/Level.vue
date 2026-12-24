@@ -186,23 +186,25 @@ onMounted(() => {
   </section>
 </template>
 <style scoped>
+@reference "../index.css";
+
 .level {
   @apply my-10 flex flex-col items-center py-2 text-center opacity-0 lg:my-0 lg:flex-row lg:items-start  lg:text-left;
-  &-content {
-    @apply px-4;
-  }
-  &-icon {
-    @apply w-[180px] 2xl:w-[220px];
-  }
-  &-name {
-    @apply py-4 text-2xl text-primary-normal lg:text-5xl;
-  }
-  &-tag {
-    @apply flex flex-col items-center lg:my-5 lg:block;
-  }
   .btn {
     @apply pointer-events-auto;
   }
+}
+.level-content {
+  @apply px-4;
+}
+.level-icon {
+  @apply w-[180px] 2xl:w-[220px];
+}
+.level-name {
+  @apply py-4 text-2xl text-primary-normal lg:text-5xl;
+}
+.level-tag {
+  @apply flex flex-col items-center lg:my-5 lg:block;
 }
 .week {
   @apply text-3xl tracking-wider  text-highlight-normal lg:text-6xl;

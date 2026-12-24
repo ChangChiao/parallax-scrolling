@@ -54,6 +54,8 @@ onUnmounted(() => {
 </template>
 
 <style scoped>
+@reference "../../index.css";
+
 .player-loading {
   @apply relative z-10 w-1/3 duration-100;
 }

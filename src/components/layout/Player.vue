@@ -232,17 +232,17 @@ onMounted(() => {
   >
     <div class="flex items-center justify-between" id="player">
       <img
-        class="player player-1 lg:translate-y-10"
+        class="player player-1 lg:[--player-y:2.5rem]"
         src="@/assets/character/character_f2e.gif"
         alt=""
       />
       <img
-        class="player player-2 lg:translate-y-10"
+        class="player player-2 lg:[--player-y:2.5rem]"
         src="@/assets/character/character_ui.gif"
         alt=""
       />
       <img
-        class="player player-3 lg:translate-y-20"
+        class="player player-3 lg:[--player-y:5rem]"
         src="@/assets/character/character_team.gif"
         alt=""
       />
@@ -252,31 +252,36 @@ onMounted(() => {
 </template>
 
 <style scoped>
+@reference "../../index.css";
+
+/* 位移要用 transform：Tailwind 4 的 translate-* 是獨立的 translate 屬性，
+   搭配 transition 時 GSAP 會讀錯起始位置 */
 .player {
   @apply relative z-10 w-1/3 duration-100;
+  transform: translate(var(--player-x, 0px), var(--player-y, 0px));
 }
 
 .offset-left {
   .player-1 {
-    @apply -translate-x-2;
+    --player-x: -0.5rem;
   }
   .player-2 {
-    @apply -translate-x-6;
+    --player-x: -1.5rem;
   }
   .player-3 {
-    @apply translate-x-4;
+    --player-x: 1rem;
   }
 }
 
 .offset-right {
   .player-1 {
-    @apply -translate-x-5;
+    --player-x: -1.25rem;
   }
   .player-2 {
-    @apply translate-x-4;
+    --player-x: 1rem;
   }
   .player-3 {
-    @apply translate-x-2;
+    --player-x: 0.5rem;
   }
 }
 </style>

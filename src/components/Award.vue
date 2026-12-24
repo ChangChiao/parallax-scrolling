@@ -197,6 +197,8 @@ onMounted(() => {
   </section>
 </template>
 <style scoped>
+@reference "../index.css";
+
 .award-title {
   @apply pb-4 text-2xl text-highlight-normal  lg:text-4xl;
 }

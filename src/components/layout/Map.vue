@@ -122,6 +122,8 @@ onMounted(() => {
 </template>
 
 <style scoped>
+@reference "../../index.css";
+
 .point {
   @apply after:absolute 
   after:-left-[11px]

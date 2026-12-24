@@ -221,6 +221,8 @@ onMounted(() => {
   </section>
 </template>
 <style scoped>
+@reference "../index.css";
+
 .slogan {
   @apply pt-2 pb-2 text-center text-3xl tracking-wider  text-highlight-normal lg:text-6xl;
 }
@@ -229,9 +231,9 @@ onMounted(() => {
 }
 .stage-item {
   @apply mx-auto flex w-3/4 flex-col items-center py-10 opacity-0 lg:w-1/3 lg:pb-0;
-  &-content {
-    @apply flex flex-col items-center bg-secondary-normal;
-  }
+}
+.stage-item-content {
+  @apply flex flex-col items-center bg-secondary-normal;
 }
 
 .for-mobile {
